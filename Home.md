@@ -1,0 +1,1 @@
+# Welcome to the Proton MO2 Installer wiki!
