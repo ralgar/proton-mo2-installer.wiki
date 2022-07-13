@@ -3,7 +3,7 @@
 2. Create an empty mod called `FNIS Output`, and place it near the very bottom of your mod list.
 3. Go to the *Data* tab, expand the `tools` and `GenerateFNIS_For_Users` directories.
 4. Right click on `GenerateFNISforUsers.exe`, and choose *Add as Executable*. Name it however you like.
-5. Go to the *Executables* edit menu (Ctrl+e), select FNIS, check *Create files in mod instead of overwrite*, and select the `FNIS Output` mod.
+5. Go to the *Executables edit menu* (Ctrl+e), select FNIS, check *Create files in mod instead of overwrite*, and select the `FNIS Output` mod.
 6. Click *Apply*, and then *OK*.
 
 ### Nemesis Installation
